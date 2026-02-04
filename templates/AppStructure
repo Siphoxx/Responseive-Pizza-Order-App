@@ -1,0 +1,13 @@
+pizza_order_app/
+├── index.php              # Main page - displays user's pizzas
+├── add.php               # Form to add new pizzas
+├── details.php           # Detailed view of single pizza
+├── config/
+│   └── db_connect.php    # Database connection settings
+├── templates/
+│   ├── header.php        # Common header with navigation
+│   ├── footer.php        # Common footer with scripts
+│   ├── delete.php        # Pizza deletion handler
+│   └── logout.php        # Session cleanup
+└── img/
+    └── pizza.svg         # Pizza icon for cards
